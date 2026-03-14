@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Narjes Jabbar | Deep Black Edition</title>
+    <style>
+        /* الخلفية سوداء بالكامل */
+        body {
+            background-color: #000000; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Consolas', 'Courier New', monospace;
+        }
+
+        /* حاوية التصميم */
+        .main-stage {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* نصوص الكود البرمجي العلوية */
+        .code-line {
+            color: #00ffcc;
+            font-size: 1rem;
+            opacity: 0.6;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-transform: lowercase;
+        }
+
+        /* الاسم بستايل نيون متوهج */
+        .name-title {
+            font-size: 5.5rem;
+            font-weight: 900;
+            color: #fff;
+            text-transform: uppercase;
+            position: relative;
+            margin: 0;
+            letter-spacing: 12px;
+            /* توهج نيون بنفسجي وأزرق */
+            text-shadow: 
+                0 0 7px #fff,
+                0 0 15px #bc00ff,
+                0 0 30px #bc00ff,
+                0 0 50px #00f2ff;
+            animation: pulse 2.5s infinite alternate;
+        }
+
+        /* أنيميشن النبض الضوئي */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                text-shadow: 0 0 10px #bc00ff, 0 0 20px #bc00ff, 0 0 40px #00f2ff;
+                opacity: 0.9;
+            }
+            100% {
+                transform: scale(1.02);
+                text-shadow: 0 0 20px #bc00ff, 0 0 40px #bc00ff, 0 0 70px #00f2ff;
+                opacity: 1;
+            }
+        }
+
+        /* خط التحميل البرمجي */
+        .loader-bar {
+            width: 100%;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-top: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .loader-bar::before {
+            content: '';
+            position: absolute;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, #00f2ff, #bc00ff, transparent);
+            animation: loading 3s infinite linear;
+        }
+
+        @keyframes loading {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        /* تأثير جزيئات الكود في الخلفية */
+        .bg-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            color: rgba(0, 255, 204, 0.05);
+            font-size: 12px;
+            pointer-events: none;
+            line-height: 1.5;
+            z-index: 1;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-particles">
+        <p style="position:absolute; top:10%; left:5%;">const narjes = true;<br>while(alive) { create(); }</p>
+        <p style="position:absolute; bottom:20%; right:10%;">01101110 01100001 01110010<br>system_status: optimized</p>
+        <p style="position:absolute; top:50%; left:2%;">#render_glow<br>opacity: 0.95;</p>
+    </div>
+
+    <div class="main-stage">
+        <div class="code-line">&lt;initiate_sequence user="narjes_jabbar" /&gt;</div>
+        
+        <h1 class="name-title">Narjes Jabbar</h1>
+        
+        <div class="loader-bar"></div>
+        
+        <div class="code-line" style="margin-top:15px; font-size: 0.8rem;">
+            status: <span style="color: #fff;">running_visual_engine_v3.0</span>
+        </div>
+    </div>
+
+</body>
+</html>
